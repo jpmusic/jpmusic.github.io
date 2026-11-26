@@ -1234,10 +1234,13 @@ function GrooveUtils() {
         fullURL = fullURL.replace("index.html", "GrooveEmbed.html");
       else if (fullURL.includes("/gscribe"))
         fullURL = fullURL.replace("/gscribe", "/groove/GrooveEmbed.html");
-      else fullURL += "GrooveEmbed.html";
+      else if (fullURL.endsWith("/"))
+        fullURL += "GrooveEmbed.html";
+      else
+        fullURL += "/GrooveEmbed.html";
     } else if (url_destination == "fullGrooveScribe") {
       // asking for the full GrooveScribe link
-      fullURL = "https://www.mikeslessons.com/gscribe";
+      fullURL = root.getGrooveUtilsBaseLocation();
     }
 
     fullURL += "?";

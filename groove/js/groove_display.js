@@ -231,9 +231,11 @@ if (typeof(GrooveDisplay) === "undefined") {
 				// console.log(abcNotation);
 				var svgReturn = myGrooveUtils.renderABCtoSVG(abcNotation);
 
-				if (linkToEditor)
-					svgTarget.innerHTML = '<a style="text-decoration: none" href="http://mikeslessons.com/gscribe/' + GrooveDefinition + '">' + svgReturn.svg + '</a>';
-				else
+				if (linkToEditor) {
+					var editorBase = myGrooveUtils.getGrooveUtilsBaseLocation();
+					var prefix = (GrooveDefinition && GrooveDefinition.charAt(0) === '?') ? '' : '?';
+					svgTarget.innerHTML = '<a style="text-decoration: none" href="' + editorBase + prefix + GrooveDefinition + '">' + svgReturn.svg + '</a>';
+				} else
 					svgTarget.innerHTML = svgReturn.svg;
 			};
 

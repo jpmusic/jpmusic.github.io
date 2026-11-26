@@ -8,7 +8,8 @@ Readme for Groove Scribe
 
 ### How do I use it
 
-* Hosted here: https://jpmusic.com.br/ (jpmusic.app@gmail.com)
+* Hosted here: https://jpmusic.com.br/groove/ (jpmusic.app@gmail.com)
+* GitHub Pages: https://jpmusic.github.io/groove/
 * Also here: http://www.mikeslessons.com/gscribe/
 * Also here: http://montulli.github.io/GrooveScribe/
 
